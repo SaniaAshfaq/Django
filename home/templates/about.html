@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block start %}
+<h2>hello iam about page</h2>
+{% for person in about %}
+<h1>{{person.Name}}</h1>
+<h2>{{person.Age}}</h2>
+{% endfor %}
+{% endblock %}

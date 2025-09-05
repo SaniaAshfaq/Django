@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block start %}
+{% for service in services %}
+<li>{% autoescape on %}
+    {{service.Name}}: {{service.Price}}
+    {% endautoescape %}</li>
+{% endfor %}
+<h1>Hello this is the service file</h1>
+{% endblock %}
