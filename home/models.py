@@ -12,4 +12,6 @@ class Product(models.Model):
     prname = models.CharField(max_length=100)
     price = models.IntegerField()
     
-    
+class Car(models.Model):
+    carname = models.CharField(max_length=100)
+    price = models.IntegerField()
