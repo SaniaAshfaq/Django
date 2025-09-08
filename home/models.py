@@ -7,7 +7,6 @@ class Student(models.Model):
     email = models.EmailField()
     address = models.TextField(null=True)
     
-    
 class Product(models.Model):
     prname = models.CharField(max_length=100)
     price = models.IntegerField()
