@@ -15,3 +15,10 @@ class Product(models.Model):
 class Car(models.Model):
     carname = models.CharField(max_length=100)
     price = models.IntegerField()
+    
+class Bike(models.Model):
+    bikename = models.CharField(max_length=100)
+    price = models.IntegerField()   
+class Bus(models.Model):
+    busname = models.CharField(max_length=100)
+    price = models.IntegerField()
